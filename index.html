@@ -2,12 +2,334 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A Parley-inspired ocean action landing page built with HTML, CSS, and JavaScript."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
     <title>Parley Landing</title>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Parley home">PARLEY</a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="#mission">Mission</a>
+          <a href="#initiatives">Initiatives</a>
+          <a href="#journal">Journal</a>
+          <a href="#operations">Operations</a>
+          <a href="#talks">Talks</a>
+          <a href="#shop">Shop</a>
+          <a class="engage-link" href="#engage">Engage</a>
+        </nav>
+
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+
+      <main id="top">
+        <section class="hero-section" aria-label="Ocean action">
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2400&q=85"
+            alt="Aerial view of turquoise ocean meeting a white sand shoreline"
+          />
+          <div class="hero-copy">
+            <p>For the oceans</p>
+            <h1>Creativity in service of the sea</h1>
+          </div>
+        </section>
+
+        <section class="mission-section" id="mission">
+          <div class="section-kicker">Mission</div>
+          <div class="mission-grid">
+            <h2>Creators, scientists and leaders working across one shared blue future.</h2>
+            <div class="mission-copy">
+              <p>
+                Parley is imagined here as a global collaboration platform for ocean
+                protection: a place where culture, research, industry and community
+                organizing meet.
+              </p>
+              <p>
+                The work is direct: reduce harmful materials, intercept pollution, restore
+                coastal ecosystems and make participation feel possible at every scale.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-image-band">
+          <img
+            src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=80"
+            alt="Diver moving through clear blue ocean water"
+          />
+        </section>
+
+        <section class="initiatives-section" id="initiatives">
+          <div class="section-heading">
+            <p>Featured initiatives</p>
+            <h2>What action looks like when many disciplines move together.</h2>
+          </div>
+
+          <div class="initiative-grid">
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Future Materials</h3>
+                <p>
+                  Developing ocean-minded alternatives that move industries away from
+                  extractive, throwaway systems.
+                </p>
+                <a href="#engage" aria-label="Learn more about Future Materials">Explore</a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Art for Oceans</h3>
+                <p>
+                  Artists and cultural partners turn awareness into visible momentum for
+                  marine protection.
+                </p>
+                <a href="#engage" aria-label="Learn more about Art for Oceans">Explore</a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Clean Waves</h3>
+                <p>
+                  Recovered coastal waste becomes proof that design can fund cleanup,
+                  education and action.
+                </p>
+                <a href="#engage" aria-label="Learn more about Clean Waves">Explore</a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Industry Partnerships</h3>
+                <p>
+                  Brands, scientists and communities test new blueprints for responsible
+                  production.
+                </p>
+                <a href="#engage" aria-label="Learn more about Industry Partnerships">
+                  Explore
+                </a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Ocean School</h3>
+                <p>
+                  Learning programs give young organizers practical tools for local
+                  environmental work.
+                </p>
+                <a href="#engage" aria-label="Learn more about Ocean School">Explore</a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Forests of the Sea</h3>
+                <p>
+                  A focus on kelp, seagrass and coastal habitats that store carbon and
+                  shelter life.
+                </p>
+                <a href="#engage" aria-label="Learn more about Forests of the Sea">
+                  Explore
+                </a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1468581264429-2548ef9eb732?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Youth Uprise</h3>
+                <p>
+                  A growing network for young leaders who organize, learn, create and
+                  protect together.
+                </p>
+                <a href="#engage" aria-label="Learn more about Youth Uprise">Explore</a>
+              </div>
+            </article>
+
+            <article class="initiative-card">
+              <img
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Expedition Labs</h3>
+                <p>
+                  Field missions gather the stories, evidence and collaborations needed for
+                  urgent change.
+                </p>
+                <a href="#engage" aria-label="Learn more about Expedition Labs">Explore</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="threats-section">
+          <div class="threats-intro">
+            <p>The threats</p>
+            <h2>When ocean systems weaken, every living system feels it.</h2>
+            <span>
+              The crises are connected, so the response has to be connected too: material
+              change, climate action and protection for the habitats where life begins.
+            </span>
+          </div>
+
+          <div class="threat-grid">
+            <article class="threat-card">
+              <img
+                src="https://images.unsplash.com/photo-1618477462146-050d2767eac4?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Plastic Pollution</h3>
+                <p>Single-use materials keep leaking into rivers, beaches, reefs and food chains.</p>
+              </div>
+            </article>
+
+            <article class="threat-card">
+              <img
+                src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Climate Pressure</h3>
+                <p>Heating seas reshape currents, weather patterns and the stability of coastal life.</p>
+              </div>
+            </article>
+
+            <article class="threat-card">
+              <img
+                src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+              />
+              <div>
+                <h3>Biodiversity Loss</h3>
+                <p>Overuse and habitat damage reduce the living complexity that keeps oceans resilient.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="approach-section" id="operations">
+          <div class="approach-copy">
+            <p class="section-kicker">The approach</p>
+            <h2>Build unlikely alliances, then turn ideas into field work.</h2>
+            <p>
+              Environmental change moves faster when artists, engineers, educators, policy
+              makers, explorers and communities can work from the same table. This page keeps
+              that editorial Parley-like stance: urgent, collaborative and visually led.
+            </p>
+          </div>
+          <img
+            src="https://images.unsplash.com/photo-1468581264429-2548ef9eb732?auto=format&fit=crop&w=1400&q=80"
+            alt="Rocky coastline with deep blue water"
+          />
+        </section>
+
+        <section class="strategy-section" id="talks">
+          <div class="strategy-header">
+            <p>The strategy</p>
+            <h2>A simple framework for complex ocean work.</h2>
+          </div>
+
+          <div class="strategy-grid">
+            <article>
+              <span>A</span>
+              <h3>Avoid</h3>
+              <p>Reduce the materials and emissions that should never reach nature.</p>
+            </article>
+            <article>
+              <span>I</span>
+              <h3>Intercept</h3>
+              <p>Capture waste and pollutants before they enter marine ecosystems.</p>
+            </article>
+            <article>
+              <span>R</span>
+              <h3>Redesign</h3>
+              <p>Change products, processes and expectations at their source.</p>
+            </article>
+          </div>
+
+          <a class="pledge-link" href="#engage">Take the pledge</a>
+        </section>
+
+        <section class="why-section" id="journal">
+          <img
+            src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1400&q=80"
+            alt="Sunlit underwater kelp forest"
+          />
+          <div>
+            <p class="section-kicker">Why Parley</p>
+            <h2>A parley is a conversation that can change the terms.</h2>
+            <p>
+              The concept is simple: bring opposing interests into dialogue, make the ocean the
+              shared ground, and turn attention into commitments that can be measured.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="engage">
+        <span class="footer-anchor" id="shop" aria-hidden="true"></span>
+        <div>
+          <a class="brand footer-brand" href="#top">PARLEY</a>
+          <p>Every contribution supports ocean education, cleanup and creative action.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#mission">About</a>
+          <a href="#initiatives">Engage</a>
+          <a href="#journal">Press</a>
+          <a href="#shop">Shop</a>
+        </div>
+        <a class="donate-button" href="#engage">Donate</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
